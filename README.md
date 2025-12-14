@@ -2,7 +2,7 @@
 
 A full-stack To-Do application built with React, Node.js, Express, and MongoDB. Features JWT authentication, CRUD operations, search, filters, and a clean, modern UI.
 
-## ✨ Features
+## Features
 
 - ✅ **CRUD Operations** - Create, Read, Update, Delete, and Complete tasks
 - 🔐 **JWT Authentication** - Secure user registration and login
@@ -12,7 +12,7 @@ A full-stack To-Do application built with React, Node.js, Express, and MongoDB. 
 - ⚡ **No Page Reload** - Smooth, single-page application experience
 - 🔒 **Protected Routes** - User-specific task management
 
-## 🚀 Tech Stack
+##  Tech Stack
 
 ### Frontend
 - React 19
@@ -70,7 +70,7 @@ Create a `.env` file in the `frontend` directory (optional):
 REACT_APP_API_BASE=http://localhost:5000
 ```
 
-## 🚀 Running the Application
+##  Running the Application
 
 ### 1. Start MongoDB
 
@@ -130,7 +130,7 @@ The frontend will open automatically at `http://localhost:3000`
    - Press Enter or click "Add"
 
 2. **Edit a Task**
-   - Click the "✏️ Edit" button on any task
+   - Click the "Edit" button on any task
    - Modify the task text
    - Press Enter to save or Escape to cancel
 
@@ -139,7 +139,7 @@ The frontend will open automatically at `http://localhost:3000`
    - The task will be marked as completed
 
 4. **Delete a Task**
-   - Click "🗑️ Delete" on any task
+   - Click "Delete" on any task
    - Confirm the deletion
 
 5. **Search Tasks**
@@ -200,7 +200,7 @@ The frontend will open automatically at `http://localhost:3000`
 Authorization: Bearer <your-jwt-token>
 ```
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 Mega_Project/
@@ -224,14 +224,14 @@ Mega_Project/
 └── README.md
 ```
 
-## 🔒 Security Features
+##  Security Features
 
 - Passwords are hashed using bcryptjs
 - JWT tokens expire after 7 days
 - Protected API routes require valid JWT tokens
 - User-specific task isolation (users can only see their own tasks)
 
-## 🎨 UI Features
+##  UI Features
 
 - Dark theme with gradient background
 - Responsive design for mobile and desktop
@@ -240,7 +240,7 @@ Mega_Project/
 - Real-time task count badge
 - Visual status indicators (Open/Done pills)
 
-## 🐛 Troubleshooting
+##  Troubleshooting
 
 ### MongoDB Connection Issues
 
@@ -259,20 +259,18 @@ Mega_Project/
 - Ensure backend CORS is properly configured
 - Check that frontend API_BASE matches backend URL
 
-## 📝 License
+##  License
 
 This project is open source and available under the MIT License.
 
-## 👨‍💻 Contributing
+## Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request.
 
-## 📧 Contact
+##  Contact
 
 For questions or support, please open an issue in the repository.
 
----
 
-**Happy Task Managing! 🎉**
 
 
